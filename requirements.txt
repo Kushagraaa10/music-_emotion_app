@@ -1,0 +1,7 @@
+streamlit
+deepface
+mtcnn
+yt-dlp
+numpy
+pillow
+tensorflow
